@@ -2,9 +2,11 @@
 
 import { useState } from "react";
 import { Bell, CheckCircle2, Circle, PackageSearch, Search } from "lucide-react";
-import { lookupTracking, normalizeTracking, SAMPLE_TRACKING, STAGES, type Shipment } from "@/lib/data";
+import { lookupTracking, lookupTrackingWithBookings, normalizeTracking, SAMPLE_TRACKING, STAGES, type Shipment } from "@/lib/data";
 
 function StageBar({ shipment }: { shipment: Shipment }) {
+  /* "Booked" is not one of the 4 delivery stages, so indexOf returns -1:
+     no stage is done or current yet — correct for a just-booked shipment. */
   const current = STAGES.indexOf(shipment.stage);
   return (
     <ol className="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-4" aria-label="Delivery progress">
@@ -50,8 +52,15 @@ export function TrackingResult({ shipment }: { shipment: Shipment }) {
         <div className="h-full origin-left animate-progress rounded-full bg-success" style={{ width: `${shipment.progress}%` }} />
       </div>
       <p className="mt-2 text-sm text-muted">
-        Estimated delivery: <strong className="text-ink">{shipment.eta}</strong>
+        {shipment.stage === "Booked" ? "Pickup: " : "Estimated delivery: "}
+        <strong className="text-ink">{shipment.stage === "Booked" ? shipment.eta.replace(/^Pickup /, "") : shipment.eta}</strong>
       </p>
+      {shipment.stage === "Booked" && shipment.pickupDate && (
+        <p className="mt-3 rounded-xl bg-info-soft px-4 py-3 text-sm font-semibold text-navy">
+          Pickup scheduled — we collect from {shipment.sender} in {shipment.origin} on{" "}
+          {shipment.eta.replace(/^Pickup /, "")}. Delivery to {shipment.receiver} in {shipment.destination} follows after pickup.
+        </p>
+      )}
 
       <StageBar shipment={shipment} />
 
@@ -92,7 +101,9 @@ export default function TrackingBox({ compact = false }: { compact?: boolean }) 
     const n = normalizeTracking(value);
     if (!n) return;
     setSearched(n);
-    setResult(lookupTracking(n));
+    /* Includes bookings made in the quote flow (localStorage), not just the
+       built-in samples — see lib/data.ts lookupTrackingWithBookings. */
+    setResult(lookupTrackingWithBookings(n));
   };
 
   return (

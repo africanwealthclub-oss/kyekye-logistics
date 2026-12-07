@@ -5,7 +5,7 @@ export const SAMPLE_TRACKING = "KYK-GH-784512";
 export const DEMO_EMAIL = "demo@kyekye-logistics.com";
 export const DEMO_PASSWORD = "demo123";
 
-export type Stage = "Picked up" | "In transit" | "Out for delivery" | "Delivered";
+export type Stage = "Booked" | "Picked up" | "In transit" | "Out for delivery" | "Delivered";
 
 export interface Checkpoint {
   label: string;
@@ -27,6 +27,9 @@ export interface Shipment {
   receiver: string;
   priceGhs: number;
   pod?: string;
+  /** Pickup date (ISO, e.g. "2026-12-08") — only set for bookings made in
+      the demo quote flow, whose stage is "Booked". */
+  pickupDate?: string;
   checkpoints: Checkpoint[];
   notifications: string[];
 }
@@ -151,6 +154,65 @@ export function lookupTracking(input: string): Shipment | null {
   return SHIPMENTS.find((s) => s.number === n) ?? null;
 }
 
+/** Format an ISO date ("2026-12-08") as "Tue 8 Dec 2026". */
+export function formatPickupDate(iso: string): string {
+  const d = new Date(iso + "T12:00:00");
+  if (Number.isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+}
+
+function formatBookedAt(iso: string): string {
+  const d = new Date(iso);
+  if (Number.isNaN(d.getTime())) return iso;
+  return d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) +
+    ", " + d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" });
+}
+
+/**
+ * Convert a demo quote-flow booking (localStorage) into a Shipment so the
+ * tracking box can show it. A just-booked shipment is stage "Booked":
+ * progress 0, only the "Booked" checkpoint done, pickup scheduled for the
+ * chosen date, later stages not yet reached.
+ */
+export function bookingToShipment(b: Booking): Shipment {
+  return {
+    number: b.number,
+    origin: b.from,
+    destination: b.to,
+    service: b.service,
+    weightKg: b.kg,
+    stage: "Booked",
+    progress: 0,
+    eta: `Pickup ${formatPickupDate(b.pickupDate)}`,
+    sender: b.sender,
+    receiver: b.receiver,
+    priceGhs: b.price,
+    pickupDate: b.pickupDate,
+    checkpoints: [
+      { label: "Booked", time: formatBookedAt(b.createdAt), place: b.from, done: true },
+      { label: "Pickup scheduled", time: formatPickupDate(b.pickupDate), place: b.from, done: false },
+      { label: "In transit", time: "Expected after pickup", place: b.to, done: false },
+      { label: "Out for delivery", time: "Expected", place: b.to, done: false },
+      { label: "Delivered", time: "Expected", place: b.to, done: false },
+    ],
+    notifications: ["Booking confirmation sent by SMS & email (demo)"],
+  };
+}
+
+/**
+ * Client-side tracking lookup: sample shipments first, then bookings made
+ * in the demo quote flow (localStorage). `lookupTracking` alone only knows
+ * the built-in samples, which is why new bookings used to return
+ * "We couldn't find it".
+ */
+export function lookupTrackingWithBookings(input: string): Shipment | null {
+  const found = lookupTracking(input);
+  if (found) return found;
+  const n = normalizeTracking(input);
+  const booking = loadBookings().find((b) => b.number === n);
+  return booking ? bookingToShipment(booking) : null;
+}
+
 /* ---------------- Quote calculator (sample rates, GH₵) ---------------- */
 
 export const CITIES = ["Accra", "Kumasi", "Takoradi", "Tema", "Tamale", "Cape Coast", "Ho", "Sunyani"];
@@ -198,6 +260,18 @@ export function quoteOptions(from: string, to: string, kg: number, service: Serv
 
 export function ghs(n: number): string {
   return "GH₵ " + n.toLocaleString("en-GH");
+}
+
+/**
+ * Ghana mobile numbers for MTN MoMo (demo validation only — nothing is
+ * charged). Accepts "024 123 4567", "0241234567" or "+233 24 123 4567".
+ * Returns the 10-digit 0-prefixed form, or null if it doesn't look like a
+ * Ghana mobile number (10 digits starting 02 or 05).
+ */
+export function normalizeGhanaMobile(input: string): string | null {
+  let digits = input.replace(/\D/g, "");
+  if (digits.startsWith("233") && digits.length === 12) digits = "0" + digits.slice(3);
+  return /^0[25]\d{8}$/.test(digits) ? digits : null;
 }
 
 /* ---------------- Static content (all fictional / sample) ---------------- */
@@ -253,6 +327,8 @@ export interface Booking {
   receiver: string;
   pickupDate: string;
   createdAt: string;
+  /** MTN MoMo number entered at booking (demo only, never charged). */
+  momoNumber?: string;
 }
 
 export function loadBookings(): Booking[] {

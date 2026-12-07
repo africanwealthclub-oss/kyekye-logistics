@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, CalendarDays, CheckCircle2, Copy, MapPin, Package, Truck, Wallet, X } from "lucide-react";
-import { CITIES, ghs, quoteOptions, saveBooking, SERVICES, type QuoteOption, type ServiceId } from "@/lib/data";
+import { CITIES, ghs, normalizeGhanaMobile, quoteOptions, saveBooking, SERVICES, type QuoteOption, type ServiceId } from "@/lib/data";
 
 const inputCls = "w-full rounded-[10px] border border-line bg-mist px-4 py-3 text-[15px] text-ink focus:border-navy focus:bg-white focus:outline-none";
 const labelCls = "mb-1.5 block text-sm font-bold text-ink";
@@ -36,6 +36,8 @@ export default function QuoteModal({ open, onClose }: { open: boolean; onClose: 
   const [receiverPhone, setReceiverPhone] = useState("");
   const [pickupDate, setPickupDate] = useState("2026-12-08");
   const [payMethod, setPayMethod] = useState<string>(PAY_METHODS[0]);
+  const [momoNumber, setMomoNumber] = useState("");
+  const [momoError, setMomoError] = useState("");
   const [tracking, setTracking] = useState("");
   const [copied, setCopied] = useState(false);
   const [error, setError] = useState("");
@@ -103,6 +105,17 @@ export default function QuoteModal({ open, onClose }: { open: boolean; onClose: 
   const book = () => {
     if (!sender.trim() || !receiver.trim()) { setError("Add both the sender and receiver names."); return; }
     if (!pickupDate) { setError("Pick a pickup date."); return; }
+    /* K2: MTN MoMo needs a number before booking — demo only, nothing is
+       actually charged. Validate it looks like a Ghana mobile number. */
+    let momo: string | undefined;
+    if (payMethod === "MTN MoMo") {
+      momo = normalizeGhanaMobile(momoNumber) ?? undefined;
+      if (!momo) {
+        setMomoError("Enter a valid Ghana MTN MoMo number — 10 digits starting 02 or 05, e.g. 024 123 4567.");
+        return;
+      }
+      setMomoError("");
+    }
     setError("");
     const num = genTracking();
     setTracking(num);
@@ -110,12 +123,12 @@ export default function QuoteModal({ open, onClose }: { open: boolean; onClose: 
       number: num, from, to,
       service: SERVICES.find((s) => s.id === service)?.name ?? "Road Freight",
       kg, price: picked?.price ?? 0, sender: sender.trim(), receiver: receiver.trim(),
-      pickupDate, createdAt: new Date().toISOString(),
+      pickupDate, createdAt: new Date().toISOString(), momoNumber: momo,
     });
     goStep(4);
   };
 
-  const reset = () => { setStep(1); setPicked(null); setTracking(""); setError(""); setCopied(false); };
+  const reset = () => { setStep(1); setPicked(null); setTracking(""); setError(""); setCopied(false); setMomoNumber(""); setMomoError(""); };
 
   return (
     <div className="fixed inset-0 z-[90] flex items-end justify-center sm:items-center sm:p-4" role="presentation">
@@ -252,13 +265,36 @@ export default function QuoteModal({ open, onClose }: { open: boolean; onClose: 
               <div className="grid gap-2 sm:grid-cols-3">
                 {PAY_METHODS.map((m) => (
                   <label key={m} className={`flex cursor-pointer items-center gap-2.5 rounded-xl border-2 p-3.5 text-[15px] font-bold transition ${payMethod === m ? "border-navy bg-mist text-ink" : "border-line text-muted hover:border-navy/40"}`}>
-                    <input type="radio" name="pay-method" value={m} checked={payMethod === m} onChange={() => setPayMethod(m)} className="accent-navy" />
+                    <input type="radio" name="pay-method" value={m} checked={payMethod === m} onChange={() => { setPayMethod(m); setMomoError(""); }} className="accent-navy" />
                     {m}
                   </label>
                 ))}
               </div>
               <p className="mt-2 text-sm text-muted">No card needed in this demo. A label and tracking number are issued on booking.</p>
             </fieldset>
+            {payMethod === "MTN MoMo" && (
+              <div>
+                <label htmlFor="q-momo" className={labelCls}>MTN MoMo number</label>
+                <input
+                  id="q-momo"
+                  type="tel"
+                  inputMode="numeric"
+                  autoComplete="tel"
+                  value={momoNumber}
+                  onChange={(e) => { setMomoNumber(e.target.value); if (momoError) setMomoError(""); }}
+                  placeholder="e.g. 024 123 4567"
+                  aria-describedby="q-momo-help"
+                  aria-invalid={momoError ? true : undefined}
+                  className={inputCls}
+                />
+                <p id="q-momo-help" className="mt-2 text-sm text-muted">
+                  <strong className="text-ink">Demo payment — nothing is actually charged.</strong>{" "}
+                  We&apos;ll send a demo MoMo payment prompt to this number to confirm the booking.
+                  Enter a Ghana mobile number — 10 digits starting 02 or 05.
+                </p>
+                {momoError && <p role="alert" className="mt-2 rounded-xl bg-danger-soft px-4 py-3 text-sm font-semibold text-danger">{momoError}</p>}
+              </div>
+            )}
             <div className="flex gap-3">
               <button type="button" onClick={() => goStep(2)} className="rounded-[10px] border-2 border-line px-5 py-3.5 text-[15px] font-bold text-ink transition hover:border-navy">Back</button>
               <button type="button" onClick={book} className="flex-1 rounded-[10px] bg-accent px-6 py-3.5 text-[15px] font-bold text-white transition hover:bg-accent-deep">
@@ -271,7 +307,12 @@ export default function QuoteModal({ open, onClose }: { open: boolean; onClose: 
         {step === 4 && picked && (
           <div className="mt-5 text-center">
             <CheckCircle2 size={52} className="mx-auto text-success" aria-hidden />
-            <p className="mt-3 text-[15px] text-muted">Your shipment is booked. Pickup is scheduled for <strong className="text-ink">{pickupDate}</strong> · paid by <strong className="text-ink">{payMethod}</strong>.</p>
+            <p className="mt-3 text-[15px] text-muted">Your shipment is booked. Pickup is scheduled for <strong className="text-ink">{pickupDate}</strong> · paid by <strong className="text-ink">{payMethod}</strong>{payMethod === "MTN MoMo" && momoNumber ? <> · MoMo <strong className="text-ink">{normalizeGhanaMobile(momoNumber) ?? momoNumber}</strong></> : null}.</p>
+            {payMethod === "MTN MoMo" && (
+              <p className="mx-auto mt-3 max-w-md rounded-xl bg-info-soft px-4 py-3 text-sm font-semibold text-navy">
+                Demo payment — nothing was actually charged. A demo MoMo prompt was sent to {normalizeGhanaMobile(momoNumber) ?? momoNumber}.
+              </p>
+            )}
             <div className="mx-auto mt-4 flex max-w-md items-center justify-between gap-3 rounded-2xl border-2 border-dashed border-navy/30 bg-mist px-5 py-4">
               <div className="text-left">
                 <p className="text-xs font-bold uppercase tracking-wider text-muted">Your tracking number</p>
