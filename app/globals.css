@@ -1,0 +1,135 @@
+/* Fonts loaded from Google Fonts at runtime (no binary font files in the
+   repo — the GitHub push path is text-only). Barlow Condensed 600/700/800
+   display + Barlow 400/500/600/700 body, font-display: swap.
+   Tokens exported from FigCraft v2 (design/kyekye-logistics-v2.figcraft,
+   collection "Kyekye", Light mode → design/tokens-v2.tailwind.css). */
+@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+/* ==========================================================================
+   Kyekye Logistics — SAMPLE logistics demo (fictional Ghanaian carrier).
+   DESIGN SYSTEM — Tailwind v4 @theme tokens. Components use the semantic
+   utilities (bg-navy, text-accent, bg-mist …), never raw hex.
+   - Navy #0B2545 / deep #081A33 (header, hero, footer, primary buttons)
+   - Orange #F97316 accent (large text on navy, fills, icons); small orange
+     text on white uses --color-accent-text #B45309 so it passes WCAG AA
+     4.5:1 (white on #F97316 is only ~3:1 — never body text on orange).
+   - Mist #F2F5F8 section bg, Ink #101828, Muted #5B6B7C, Success #15803D,
+     Gold #E9B44C (badges only). Radius 16 cards, 10 buttons/inputs.
+   - Type: Barlow Condensed (display) + Barlow (body). 8px spacing rhythm.
+   ========================================================================== */
+@theme {
+  --color-navy: #0b2545;
+  --color-navy-deep: #081a33;
+  --color-navy-soft: #14365e;
+  --color-accent: #f97316;
+  --color-accent-deep: #ea580c;
+  --color-accent-text: #b45309;
+  --color-bg: #ffffff;
+  --color-mist: #f2f5f8;
+  --color-line: #e4e9ef;
+  --color-ink: #101828;
+  --color-muted: #5b6b7c;
+  --color-success: #15803d;
+  --color-success-soft: #e6f4ea;
+  --color-gold: #e9b44c;
+  --color-danger: #b42318;
+  --color-danger-soft: #fdecea;
+  --color-warning: #854d0e;
+  --color-warning-soft: #fef3c7;
+  --color-info-soft: #e0ecfd;
+  /* Third-party brand color (WhatsApp) — used only for WhatsApp actions. */
+  --color-whatsapp: #25d366;
+
+  /* Radius scale (hierarchy, not one radius everywhere) */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  /* Named z-index layers */
+  --z-nav: 40;
+  --z-modal: 90;
+  --z-toast: 100;
+
+  /* Motion durations */
+  --dur-fast: 120ms;
+  --dur-base: 200ms;
+  --dur-slow: 400ms;
+
+  --font-display: "Barlow Condensed", "Barlow", system-ui, sans-serif;
+  --font-sans: "Barlow", system-ui, -apple-system, sans-serif;
+
+  --radius-card: 16px;
+
+  --animate-fade-up: fade-up 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fade-in: fade-in 0.25s ease-out both;
+  --animate-pop-in: pop-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+  /* Progress bar animates transform (scaleX) only — never layout width. */
+  --animate-progress: progress 1.1s cubic-bezier(0.22, 1, 0.36, 1) both;
+
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(18px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes pop-in {
+    from { opacity: 0; transform: translateY(12px) scale(0.98); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  @keyframes progress {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+  }
+}
+
+/* Fluid display type (senior-uiux-designer §4): hero headline scales with
+   the viewport instead of jumping between two fixed sizes. */
+.hero-title {
+  font-size: clamp(2.6rem, 1.6rem + 4.5vw, 3.75rem);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
+}
+
+/* Tabular numerals for KPIs, prices and tables (no jitter). */
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* Hero entrance stagger — one orchestrated moment, transform/opacity only. */
+.d1 { animation-delay: 60ms; }
+.d2 { animation-delay: 140ms; }
+.d3 { animation-delay: 220ms; }
+.d4 { animation-delay: 300ms; }
+.d5 { animation-delay: 380ms; }
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-bg font-sans text-ink antialiased;
+    text-wrap: pretty;
+  }
+  h1, h2, h3 { font-family: var(--font-display); }
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+/* Scroll-reveal: elements start hidden only when JS adds .reveal; the
+   observer in page.tsx adds .in. No-JS / reduced-motion still shows content
+   because .reveal without .in only applies when js-reveal is on <html>. */
+html.js-reveal .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.6s ease, transform 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+html.js-reveal .reveal.in { opacity: 1; transform: translateY(0); }
+@media (prefers-reduced-motion: reduce) {
+  html.js-reveal .reveal { opacity: 1; transform: none; transition: none; }
+}

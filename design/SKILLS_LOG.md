@@ -1,0 +1,121 @@
+# Kyekye Logistics v2 — Skills Log (7 Dec 2026)
+
+Every skill in the task's roster was read (SKILL.md head + core guidance;
+full reads: figcraft, preview-demo-pipeline). One line each: read? + how
+applied / why not applicable. Figma skills are banned for this rebuild and
+are logged under NOT APPLICABLE.
+
+## Applicable — read and applied
+
+- senior-uiux-designer — read; plan-first, one signature element (hero tracking box), real copy, no lorem, mobile-first.
+- web-design-engineer — read; build + acceptance of homepage, tracking, quote modal; photo-first hero, no illustration.
+- emil-design-engineering — read; tracking-box/quote-flow engineering, press/hover states, modal origin, spring easing.
+- muapi-ui-design — read; atomic FigCraft components (tracking box, service card, fleet card, timeline) in the v2 file.
+- human-interface-mastery — read; 44px+ targets, 8pt grid, 5 button states, spring easing, deslopped copy.
+- perfect-ui — read; anti-slop pass — navy/orange vibe lock, custom SVG logo, honest copy, no emoji, no gradients as imagery.
+- web-design-reviewer — read; PRE-DONE GATE — FigCraft screenshots viewed, live routes checked; notes in GATE_NOTES.md.
+- build-awwwards-quality-sites — read; art direction from the ShipNova pin (traits only, no copied assets), hero focal photo, one motion moment.
+- frontend-design — read; distinctive industrial-logistics identity from the brief, not a template default.
+- landing-page-design — read; one primary action (get a quote), hero → trust → services → proof → final CTA structure.
+- ui-ux-pro-max — read; palette/font-pairing reasoning applied (Barlow Condensed + Barlow), UX rules for tracking/quote flows.
+- ui-skills — read; baseline cleanup pass — spacing, hierarchy, labelled icon-only buttons, no mixed primitive systems.
+- designer-skills — read; structured self-critique (first impression, usability, hierarchy) applied to the FigCraft screenshots.
+- interface-review — read; change-scoped review of the v2 diff (fonts, fleet photo, modal trap, skip links) — findings fixed, not re-litigated.
+- web-design-guidelines — read; Vercel web-interface-guidelines rules checked against the rebuilt pages (semantic landmarks, focus, touch targets).
+- theme-factory — read; theme discipline applied (one palette + one font pairing locked before code); no theme showcase needed.
+- canvas-design — read; design-philosophy input to the navy/orange industrial visual language; no poster deliverable.
+- taste-skill — read; anti-slop gate — real photos only, plain copy, one section per screen, quiet micro-interactions.
+- taste-design — read; semantic design-system rules applied to tokens (primitive → semantic) and component behaviours.
+- composition-patterns — read; compound components avoided boolean-prop sprawl (TrackingBox/TrackingResult split, modal steps).
+- brand-guidelines — read; Anthropic brand rules NOT applied to the demo brand (Kyekye has its own navy/orange identity per the plan); used as a consistency reference only.
+- apple-design — read; fluid-motion principles for the modal sheet (interruptible, spring easing, reduced-motion respected).
+- algorithmic-art — read; no generative art in this demo — applied as restraint (no decorative generated imagery; real photos only).
+- make-interfaces-feel-better — read; polish pass — tabular numerals, focus rings, image outlines, shadow restraint, 10%-speed motion review.
+- anthropic-design-critique — read; critique framework applied to the FigCraft frames (first impression → usability → hierarchy).
+- anthropic-design-handoff — read; handoff specs recorded in DESIGN_PLAN.md (tokens, states, breakpoints, modal behaviour).
+- anthropic-design-system — read; system audit — zero hard-coded hex in components, token layers documented.
+- anthropic-user-research — read; audience inference from the brief (Ghanaian SMEs/market traders on mid-range Android) drove mobile-first + WhatsApp CTA.
+- anthropic-research-synthesis — read; synthesised the brief + last round's follow-ups into the v2 change list (fonts, fleet photo, trap, skip link).
+- anthropic-ux-copy — read; microcopy pass — clear/concise/human CTAs, error messages, empty states ("No shipments match that search").
+- generate-design — read; Stitch MCP not connected in this session — applied its design-token/variant discipline via FigCraft instead of Stitch.
+- code-to-design — read; Stitch MCP not connected — applied its extract-design-system guidance in reverse (FigCraft tokens → globals.css).
+- manage-design-system — read; Stitch MCP not connected — the FigCraft "Kyekye" collection is the source of truth, exported to Tailwind.
+- stitch-react-components — read; Stitch MCP not connected — applied its modular-component + visual-audit discipline to the React components.
+- improve-animations — read; motion audit — one hero moment, transform/opacity only, no animation where it doesn't explain change.
+- pick-ui-library — read; checked package.json first — no new library added; minimal deps (next/react/lucide) per the pipeline.
+- impeccable — read; craft bar applied — verified by looking at rendered FigCraft frames and built routes, not by assumption.
+- design-system-tokens — read; three token layers (primitive → semantic → component) in globals.css @theme.
+- tailwind-design-system — read; Tailwind v4 @theme, semantic utilities only, no hex in components.
+- smart-color-palette — read; palette + accent-text AA rule (#B45309 small orange text passes 4.5:1; white on #F97316 never body text).
+- design-system-extractor — read; tokens extracted from the FigCraft file into code (tokens-v2.tailwind.css → globals.css).
+- frontend-motion-wizard — read; motion system — hero stagger, observer reveals, mobile sheet modal, GPU-only transforms.
+- gsap-scroll-animations-award-style-60fps-accessible — read; GSAP deliberately NOT shipped for one fade (the skill's own rule); CSS reveals instead.
+- gsap-react-pro — read; GSAP patterns reviewed; no GSAP dependency added — CSS-only motion per the plan.
+- animation-review — read; reviewed all motion against the craft bar — hero stagger + progress scaleX only, reduced-motion collapses it.
+- motion-interaction — read; micro-interactions — tracking progress animates transform scaleX, never layout width; modal spring.
+- cinematic-4k-landing-page — read; conversion structure (hero → trust → services → proof → final CTA), real photo hero with scrim.
+- premium-animated-website-that-doesn-t-look-ai-made — read; quality bar from DHL/FedEx/Maersk references; static scroll QA (no dead scroll, no horizontal overflow).
+- animate — read; animation decisions made in order — only the hero moment and progress bar animate; everything else is quiet.
+- find-animation-opportunities — read; swept the UI and rejected most candidates — only hero entrance, progress bar, modal pop-in kept.
+- remotion-best-practices — read; no video in this demo — applied as restraint (no video deliverable attempted).
+- threejs-skills — read; no 3D in this demo — applied as restraint (no WebGL scene; a logistics site doesn't need one).
+- marketing-psychology-pro — read; quote/tracking copy, "Ready to ship?" CTA, business-account copy (anchoring on instant GH₵ price, social proof labelled sample).
+- editorial-article-designer — read; news / service-updates section copy (3 real-dated updates + sustainability note).
+- copywriting — read; headline/CTA copy — "Ghana moves on Kyekye.", plain voice, supportable claims only, no hype words.
+- marketing-cro — read; conversion diagnosis — tracking box in hero, one primary CTA per viewport, quote form fields minimised.
+- page-cro — read; same CRO lens on the quote modal — 3 steps, inline errors, payment choice up front, no surprise fields.
+- build-dashboard — read; admin KPI dashboard + weekly bar chart + CSV export + filterable shipments table.
+- dashboard-admin-ui — read; operational dashboard family — dense current data, status chips carry text labels (never hue alone), empty states.
+- data-visualization — read; chart title states the takeaway ("Friday is the peak day"), bars start at zero, "view as table" fallback, en-GH GH₵ formatting.
+- accessibility-auditor — read; WCAG 2.2 AA audit — see GATE_NOTES.md; closed the modal-trap + skip-link follow-ups.
+- accessibility-audit — read; WCAG 2.1 AA checklist applied (contrast, labels, touch targets, keyboard, focus indicator).
+- web-accessibility — read; POUR + evidence-led workflow — automated checks where possible, manual code checks for the rest (no live browser in this subagent).
+- web-performance-pro — read; photo sizes (hero w=2000, cards w=1200), lazy loading below the fold, no layout shift (fixed image heights).
+- cloudflare-web-perf — read; same performance lens as web-performance-pro; Core Web Vitals thresholds noted, no Cloudflare deployment used.
+- seo-audit-report-generator — read; evidence-led SEO — titles, meta, OG, canonical, JSON-LD, sitemap, robots, llms.txt.
+- web-qa-launch — read; final QA-and-launch gate — test matrix applied as far as a headless subagent can (routes, build, greps); live-browser part owed.
+- sentry-sdk-setup — read; per the skill's own rule (confirm intent before installing) and no user confirmation for Sentry — not wired; errors surface locally.
+- debugging-and-error-recovery — read; build failure diagnosed (Tailwind scanned design/hero-code.tailwind.tsx and css-loader tried to resolve url(image.png)) — minimal fix (real Pexels URL in the export), confirmed by a passing rebuild.
+- audit-website — read; squirrel CLI not installed — applied via manual audit (routes, greps, HTML checks) instead of the CLI loop.
+- playwright-skill — read; no live browser in this subagent — Playwright checks not run; live-browser checklist owed to the parent.
+- webapp-testing — read; same constraint — testing done via production server + curl + code inspection; browser flows owed.
+- test-driven-development — read; no automated test suite in this demo (pipeline gates are build + route + grep checks); the live-browser end-to-end checks are the owed test.
+- verification-before-completion — read; evidence before claims — every claim in the report carries fresh verification output (build log, curl statuses, greps).
+- fullstack-architecture — read; typed Shipment/Booking models, App Router, localStorage demo store, README + deploy notes.
+- ci-cd-and-automation — read; GitHub → Vercel path + checks (build before push, verify deployment status before reporting live).
+- workflow — read; resumable rebuild steps — FigCraft → code → build → push → deploy, each verified before the next.
+- auth-rbac-security — read; demo login explicitly demo-only (creds shown on page), generic login error, security headers in next.config.mjs.
+- react-best-practices — read; no waterfalls, minimal bundle (no new deps), server components by default, client only where interactive.
+- react-view-transitions — read; no route transitions added — View Transitions must communicate spatial continuity; the modal/route flows here don't need them.
+- shadcn — read; no shadcn components installed (minimal deps per pipeline) — compose-don't-reinvent applied to the hand-built modal/table.
+- deploy-to-vercel — read; deploy as preview first, project already linked; redeploy existing project, verify status + URL.
+- vercel-cli-with-tokens — read; token-based CLI path noted; the Vercel connector is the deploy route used here.
+- web-artifacts-builder — read; not used as a build path (this is a Next.js app, not a Claude artifact) — anti-slop guidance applied.
+- platform-design-web — read; semantic HTML, WCAG 2.2, responsive rules applied across homepage/admin/customer.
+- imagegen — read; no AI images — all photos are real verified Pexels per the plan; no image generation attempted.
+- claude-seo — read; Ahrefs MCP not connected — applied via the seo-audit-report-generator checks instead (no live Ahrefs data claimed).
+- schema-markup — read; JSON-LD Organization schema in layout.tsx, accurate to the page content, no invented markup.
+- geo-optimizer — read; geo CLI not installed — applied the citable-content part (JSON-LD, sitemap, robots, llms.txt, plain-language copy).
+- writing-plans — read; the rebuild plan file is the spec; tasks executed in its order (design → code → build → push → deploy).
+- executing-plans — read; executed the plan inline, task by task, with the plan as the binding authority.
+- subagent-driven-development — read; not applicable as a pattern here — this worker IS the delegated implementer; no further delegation.
+- skill-creator — read; no new skill created — the rebuild reused the existing roster; no skill needed creating.
+- preview-demo-pipeline — read; end-to-end flow followed — FigCraft-first, Pexels 200-checks, @import fonts, push_files, Vercel, 3 links.
+- storytold-install — read; FigCraft CLI 0.20.0 already installed and verified (`figcraft-cli --version`); no reinstall needed.
+- figcraft — read (SKILL.md + references/commands.md + node-properties.md); design built with CLI one-shots, real photos placed, screenshots viewed, tokens + code exported.
+
+## Not applicable — logged with reason
+
+- figma — NOT USED: user banned Figma for this rebuild; FigCraft only.
+- figma-implement-design — NOT USED: same ban; FigCraft only.
+- figma-create-design-system-rules — NOT USED: same ban; FigCraft only.
+- uk-engineering-outreach — NOT USED: outreach-only, not demo building.
+- no-website-lead-outreach — NOT USED: outreach-only, not demo building.
+- browser_lead_extraction — NOT USED: outreach-only, not demo building.
+- fresh_lead_website_audit — NOT USED: outreach-only, not demo building.
+- booking-demo-outreach — NOT USED: outreach context for the demo, not the build itself (quote flow context noted in the plan).
+- nothing-design-system — NOT USED: no demo asks for Nothing style (user's own carve-out).
+- platform-design-android — NOT USED: native mobile platform; demos are web.
+- platform-design-ios — NOT USED: native mobile platform; demos are web.
+- ecommerce-systems — NOT USED: no e-commerce checkout — shipment booking uses its own flow (per plan + task).
+- agent-development — NOT USED: no new agent needed for this rebuild.

@@ -1,0 +1,557 @@
+[
+ {
+  "command": "file.new",
+  "params": {
+   "name": "Kyekye Logistics v2"
+  }
+ },
+ {
+  "command": "variable.createCollection",
+  "params": {
+   "modes": [
+    "Light"
+   ],
+   "name": "Kyekye"
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/navy",
+   "type": "color",
+   "values": {
+    "Light": "#0B2545"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/navy-deep",
+   "type": "color",
+   "values": {
+    "Light": "#081A33"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/navy-soft",
+   "type": "color",
+   "values": {
+    "Light": "#14365E"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/accent",
+   "type": "color",
+   "values": {
+    "Light": "#F97316"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/accent-deep",
+   "type": "color",
+   "values": {
+    "Light": "#EA580C"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/accent-text",
+   "type": "color",
+   "values": {
+    "Light": "#B45309"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/mist",
+   "type": "color",
+   "values": {
+    "Light": "#F2F5F8"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/ink",
+   "type": "color",
+   "values": {
+    "Light": "#101828"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/muted",
+   "type": "color",
+   "values": {
+    "Light": "#5B6B7C"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/success",
+   "type": "color",
+   "values": {
+    "Light": "#15803D"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/gold",
+   "type": "color",
+   "values": {
+    "Light": "#E9B44C"
+   }
+  }
+ },
+ {
+  "command": "variable.create",
+  "params": {
+   "collection": "Kyekye",
+   "name": "color/line",
+   "type": "color",
+   "values": {
+    "Light": "#E4E9EF"
+   }
+  }
+ },
+ {
+  "as": "hero",
+  "command": "frame.create",
+  "params": {
+   "height": 820,
+   "name": "Home \u2014 Hero",
+   "props": {
+    "fill": "#0B2545"
+   },
+   "width": 1440,
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "height": 820,
+   "mode": "fill",
+   "name": "Hero \u2014 box trucks at sunset",
+   "parent": {
+    "$ref": "hero"
+   },
+   "path": "/home/hatch/workspace/kyekye-logistics/photos/2199293.jpg",
+   "width": 1440,
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 820,
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "opacity": 0.55
+   },
+   "type": "rectangle",
+   "width": 1440,
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 72,
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#081A33"
+   },
+   "type": "rectangle",
+   "width": 1440,
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 26,
+    "fontStyle": "Bold",
+    "letterSpacing": 3
+   },
+   "text": "KYEKYE",
+   "type": "text",
+   "width": 200,
+   "x": 80,
+   "y": 22
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "opacity": 0.9
+   },
+   "text": "Services    Tracking    Shipping    Business Solutions    About    Contact",
+   "type": "text",
+   "width": 720,
+   "x": 380,
+   "y": 27
+  }
+ },
+ {
+  "as": "cta",
+  "command": "node.create",
+  "params": {
+   "height": 44,
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "cornerRadius": 10,
+    "fill": "#F97316"
+   },
+   "type": "rectangle",
+   "width": 120,
+   "x": 1240,
+   "y": 14
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Ship Now",
+   "type": "text",
+   "width": 120,
+   "x": 1240,
+   "y": 26
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#F97316",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 16,
+    "fontStyle": "Bold",
+    "letterSpacing": 2
+   },
+   "text": "ACCRA \u00b7 KUMASI \u00b7 TAKORADI \u00b7 TEMA PORT \u00b7 TAMALE",
+   "type": "text",
+   "width": 900,
+   "x": 80,
+   "y": 118
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 88,
+    "fontStyle": "Bold",
+    "lineHeight": "100%"
+   },
+   "text": "Ghana moves\non Kyekye.",
+   "type": "text",
+   "width": 900,
+   "x": 80,
+   "y": 152
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 20,
+    "lineHeight": "140%",
+    "opacity": 0.9
+   },
+   "text": "Road, air and ocean freight, warehousing and last-mile delivery \u2014 tracked at every checkpoint, from Tema port to Tamale.",
+   "type": "text",
+   "width": 640,
+   "x": 80,
+   "y": 356
+  }
+ },
+ {
+  "as": "btn1",
+  "command": "node.create",
+  "params": {
+   "height": 56,
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "cornerRadius": 10,
+    "fill": "#F97316"
+   },
+   "type": "rectangle",
+   "width": 190,
+   "x": 80,
+   "y": 452
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Get a Quote \u2192",
+   "type": "text",
+   "width": 190,
+   "x": 80,
+   "y": 469
+  }
+ },
+ {
+  "as": "btn2",
+  "command": "node.create",
+  "params": {
+   "height": 56,
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "cornerRadius": 10,
+    "fill": "#14365E",
+    "stroke": "#FFFFFF",
+    "strokeWeight": 2
+   },
+   "type": "rectangle",
+   "width": 220,
+   "x": 286,
+   "y": 452
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Track a Shipment",
+   "type": "text",
+   "width": 220,
+   "x": 286,
+   "y": 469
+  }
+ },
+ {
+  "as": "trackbox",
+  "command": "node.create",
+  "params": {
+   "height": 196,
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "cornerRadius": 16,
+    "fill": "#FFFFFF"
+   },
+   "type": "rectangle",
+   "width": 900,
+   "x": 80,
+   "y": 556
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "Track your shipment",
+   "type": "text",
+   "width": 400,
+   "x": 108,
+   "y": 578
+  }
+ },
+ {
+  "as": "trackinput",
+  "command": "node.create",
+  "params": {
+   "height": 56,
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "cornerRadius": 10,
+    "fill": "#F2F5F8",
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 560,
+   "x": 108,
+   "y": 616
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "Enter tracking, AWB or container number",
+   "type": "text",
+   "width": 528,
+   "x": 124,
+   "y": 634
+  }
+ },
+ {
+  "as": "trackbtn",
+  "command": "node.create",
+  "params": {
+   "height": 56,
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "cornerRadius": 10,
+    "fill": "#0B2545"
+   },
+   "type": "rectangle",
+   "width": 180,
+   "x": 684,
+   "y": 616
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Track shipment",
+   "type": "text",
+   "width": 180,
+   "x": 684,
+   "y": 633
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "hero"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14
+   },
+   "text": "Try the sample: KYK-GH-784512 \u2014 Accra \u2192 Kumasi, out for delivery.",
+   "type": "text",
+   "width": 844,
+   "x": 108,
+   "y": 692
+  }
+ }
+]

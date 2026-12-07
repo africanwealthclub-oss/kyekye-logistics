@@ -1,0 +1,35 @@
+# Kyekye Logistics
+
+> Kyekye Logistics is a fictional Ghanaian logistics company created as a
+> SAMPLE demo. It is not a real business. All figures, clients and shipments
+> are sample data for demonstration only.
+
+## Services
+
+- Road Freight — Accra to Kumasi in a day, full-truck and shared loads
+- Air Freight — via Kotoka International Airport (ACC), 2–5 days
+- Ocean / Sea Freight — FCL and LCL through Tema Port, 18–32 days
+- Rail Freight — Tema–Accra rail linehaul for heavy, regular loads
+- Warehousing & Storage — 12,000 m² across Accra and Tema
+- Last-Mile / Courier Delivery — same-day in Accra, next-day nationwide
+- Supply Chain & Logistics Management and Customs Clearance (GRA / ICUMS)
+
+## Coverage
+
+Accra (head office + Accra Hub, Dzorwulu), Kumasi, Takoradi, Tema Port,
+Tamale, Cape Coast, Ho, Sunyani.
+
+## Key pages
+
+- Homepage: https://kyekye-logistics-dave-da3c.vercel.app/
+- Tracking: enter a sample number such as KYK-GH-784512 (Accra → Kumasi)
+- Get a Quote: instant GH₵ estimate, then book a shipment (MTN MoMo, bank
+  transfer, or pay on pickup)
+- Admin demo: https://kyekye-logistics-dave-da3c.vercel.app/admin
+  (demo login demo@kyekye-logistics.com / demo123)
+- Customer demo: https://kyekye-logistics-dave-da3c.vercel.app/customer
+  (same demo login)
+
+## Contact (sample)
+
+Phone +233 30 274 8100 · hello@kyekye-logistics.com · Dzorwulu, Accra, Ghana

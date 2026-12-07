@@ -1,0 +1,1274 @@
+[
+ {
+  "as": "Services",
+  "command": "frame.create",
+  "params": {
+   "height": 1000,
+   "name": "Services",
+   "props": {
+    "fill": "#FFFFFF"
+   },
+   "width": 1440,
+   "x": 1600,
+   "y": 0
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold",
+    "letterSpacing": 2
+   },
+   "text": "WHAT WE MOVE",
+   "type": "text",
+   "width": 600,
+   "x": 80,
+   "y": 56
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 56,
+    "fontStyle": "Bold"
+   },
+   "text": "Six ways to move your cargo",
+   "type": "text",
+   "width": 1000,
+   "x": 80,
+   "y": 84
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 18
+   },
+   "text": "One partner for the whole journey \u2014 quoted in GH\u20b5, tracked at every step.",
+   "type": "text",
+   "width": 900,
+   "x": 80,
+   "y": 152
+  }
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "height": 240,
+   "mode": "fill",
+   "name": "Services \u2014 container terminal aerial",
+   "parent": {
+    "$ref": "Services"
+   },
+   "path": "/home/hatch/workspace/kyekye-logistics/photos/1427107.jpg",
+   "width": 1280,
+   "x": 80,
+   "y": 206
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 222,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 405,
+   "x": 80,
+   "y": 478
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 48,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 12
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 104,
+   "y": 502
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 22,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "R",
+   "type": "text",
+   "width": 48,
+   "x": 104,
+   "y": 512
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 22,
+    "fontStyle": "Bold"
+   },
+   "text": "Road Freight",
+   "type": "text",
+   "width": 357,
+   "x": 104,
+   "y": 566
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "lineHeight": "135%"
+   },
+   "text": "Accra \u2192 Kumasi in a day. Full-truck and shared loads, next possible business day.",
+   "type": "text",
+   "width": 357,
+   "x": 104,
+   "y": 598
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "From GH\u20b5 25 \u00b7 Next day",
+   "type": "text",
+   "width": 357,
+   "x": 104,
+   "y": 666
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 222,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 405,
+   "x": 515,
+   "y": 478
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 48,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 12
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 539,
+   "y": 502
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 22,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "A",
+   "type": "text",
+   "width": 48,
+   "x": 539,
+   "y": 512
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 22,
+    "fontStyle": "Bold"
+   },
+   "text": "Air Freight",
+   "type": "text",
+   "width": 357,
+   "x": 539,
+   "y": 566
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "lineHeight": "135%"
+   },
+   "text": "Kotoka (ACC) to the world in 2\u20135 days. Express documents and urgent cargo.",
+   "type": "text",
+   "width": 357,
+   "x": 539,
+   "y": 598
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "From GH\u20b5 120 \u00b7 2\u20135 days",
+   "type": "text",
+   "width": 357,
+   "x": 539,
+   "y": 666
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 222,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 405,
+   "x": 950,
+   "y": 478
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 48,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 12
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 974,
+   "y": 502
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 22,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "O",
+   "type": "text",
+   "width": 48,
+   "x": 974,
+   "y": 512
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 22,
+    "fontStyle": "Bold"
+   },
+   "text": "Ocean / Sea Freight",
+   "type": "text",
+   "width": 357,
+   "x": 974,
+   "y": 566
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "lineHeight": "135%"
+   },
+   "text": "FCL & LCL through Tema port, cleared in-house. 18\u201332 days from China and Europe.",
+   "type": "text",
+   "width": 357,
+   "x": 974,
+   "y": 598
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "From GH\u20b5 940 \u00b7 18\u201332 days",
+   "type": "text",
+   "width": 357,
+   "x": 974,
+   "y": 666
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 222,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 405,
+   "x": 80,
+   "y": 724
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 48,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 12
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 104,
+   "y": 748
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 22,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "R",
+   "type": "text",
+   "width": 48,
+   "x": 104,
+   "y": 758
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 22,
+    "fontStyle": "Bold"
+   },
+   "text": "Rail Freight",
+   "type": "text",
+   "width": 357,
+   "x": 104,
+   "y": 812
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "lineHeight": "135%"
+   },
+   "text": "Tema\u2013Accra rail linehaul for heavy, regular loads \u2014 the low-carbon way to move bulk.",
+   "type": "text",
+   "width": 357,
+   "x": 104,
+   "y": 844
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "From GH\u20b5 45 \u00b7 Scheduled",
+   "type": "text",
+   "width": 357,
+   "x": 104,
+   "y": 912
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 222,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 405,
+   "x": 515,
+   "y": 724
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 48,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 12
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 539,
+   "y": 748
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 22,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "W",
+   "type": "text",
+   "width": 48,
+   "x": 539,
+   "y": 758
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 22,
+    "fontStyle": "Bold"
+   },
+   "text": "Warehousing & Storage",
+   "type": "text",
+   "width": 357,
+   "x": 539,
+   "y": 812
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "lineHeight": "135%"
+   },
+   "text": "12,000 m\u00b2 across Accra and Tema. Pick, pack and dispatch under one roof.",
+   "type": "text",
+   "width": 357,
+   "x": 539,
+   "y": 844
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "From GH\u20b5 18 / pallet / day",
+   "type": "text",
+   "width": 357,
+   "x": 539,
+   "y": 912
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 222,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 405,
+   "x": 950,
+   "y": 724
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 48,
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 12
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 974,
+   "y": 748
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 22,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "L",
+   "type": "text",
+   "width": 48,
+   "x": 974,
+   "y": 758
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 22,
+    "fontStyle": "Bold"
+   },
+   "text": "Last-Mile / Courier Delivery",
+   "type": "text",
+   "width": 357,
+   "x": 974,
+   "y": 812
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "lineHeight": "135%"
+   },
+   "text": "Same-day in Accra, next-day nationwide. Proof of delivery on every drop.",
+   "type": "text",
+   "width": 357,
+   "x": 974,
+   "y": 844
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Services"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "From GH\u20b5 25 \u00b7 Same-day",
+   "type": "text",
+   "width": 357,
+   "x": 974,
+   "y": 912
+  }
+ },
+ {
+  "as": "Fleet & Coverage",
+  "command": "frame.create",
+  "params": {
+   "height": 1020,
+   "name": "Fleet & Coverage",
+   "props": {
+    "fill": "#FFFFFF"
+   },
+   "width": 1440,
+   "x": 3200,
+   "y": 0
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold",
+    "letterSpacing": 2
+   },
+   "text": "OUR FLEET",
+   "type": "text",
+   "width": 600,
+   "x": 80,
+   "y": 56
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 56,
+    "fontStyle": "Bold"
+   },
+   "text": "Trucks, vans and port muscle",
+   "type": "text",
+   "width": 1000,
+   "x": 80,
+   "y": 84
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 18
+   },
+   "text": "120+ vehicles and 12,000 m\u00b2 of warehouse space, all under one tracking system.",
+   "type": "text",
+   "width": 900,
+   "x": 80,
+   "y": 152
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 330,
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 310,
+   "x": 80,
+   "y": 206
+  }
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "height": 200,
+   "mode": "fill",
+   "name": "Fleet \u2014 Box trucks \u2014 3.5 t",
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "path": "/home/hatch/workspace/kyekye-logistics/photos/2199293.jpg",
+   "width": 310,
+   "x": 80,
+   "y": 206
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 20,
+    "fontStyle": "Bold"
+   },
+   "text": "Box trucks \u2014 3.5 t",
+   "type": "text",
+   "width": 270,
+   "x": 100,
+   "y": 424
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "lineHeight": "135%"
+   },
+   "text": "City drops & market runs, 42 units",
+   "type": "text",
+   "width": 270,
+   "x": 100,
+   "y": 458
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 330,
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 310,
+   "x": 410,
+   "y": 206
+  }
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "height": 200,
+   "mode": "fill",
+   "name": "Fleet \u2014 Long-haul trucks \u2014 20 t",
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "path": "/home/hatch/workspace/kyekye-logistics/photos/5410923.jpg",
+   "width": 310,
+   "x": 410,
+   "y": 206
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 20,
+    "fontStyle": "Bold"
+   },
+   "text": "Long-haul trucks \u2014 20 t",
+   "type": "text",
+   "width": 270,
+   "x": 430,
+   "y": 424
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "lineHeight": "135%"
+   },
+   "text": "Accra\u2013Kumasi\u2013Tamale linehaul, 18 units",
+   "type": "text",
+   "width": 270,
+   "x": 430,
+   "y": 458
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 330,
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 310,
+   "x": 740,
+   "y": 206
+  }
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "height": 200,
+   "mode": "fill",
+   "name": "Fleet \u2014 Courier vans",
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "path": "/home/hatch/workspace/kyekye-logistics/photos/6169668.jpg",
+   "width": 310,
+   "x": 740,
+   "y": 206
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 20,
+    "fontStyle": "Bold"
+   },
+   "text": "Courier vans",
+   "type": "text",
+   "width": 270,
+   "x": 760,
+   "y": 424
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "lineHeight": "135%"
+   },
+   "text": "Same-day Accra + last-mile, 60 units",
+   "type": "text",
+   "width": 270,
+   "x": 760,
+   "y": 458
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 330,
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 310,
+   "x": 1070,
+   "y": 206
+  }
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "height": 200,
+   "mode": "fill",
+   "name": "Fleet \u2014 Container handling",
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "path": "/home/hatch/workspace/kyekye-logistics/photos/2226458.jpg",
+   "width": 310,
+   "x": 1070,
+   "y": 206
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 20,
+    "fontStyle": "Bold"
+   },
+   "text": "Container handling",
+   "type": "text",
+   "width": 270,
+   "x": 1090,
+   "y": 424
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "lineHeight": "135%"
+   },
+   "text": "Tema port FCL / LCL, gantry + reach stackers",
+   "type": "text",
+   "width": 270,
+   "x": 1090,
+   "y": 458
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold",
+    "letterSpacing": 2
+   },
+   "text": "COVERAGE & NETWORK",
+   "type": "text",
+   "width": 600,
+   "x": 80,
+   "y": 580
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 40,
+    "fontStyle": "Bold"
+   },
+   "text": "Every region, one network",
+   "type": "text",
+   "width": 700,
+   "x": 80,
+   "y": 608
+  }
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "height": 300,
+   "mode": "fill",
+   "name": "Coverage \u2014 warehouse hall",
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "path": "/home/hatch/workspace/kyekye-logistics/photos/236705.jpg",
+   "width": 620,
+   "x": 80,
+   "y": 668
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 17,
+    "lineHeight": "140%"
+   },
+   "text": "Accra \u2014 Head office + Accra Hub, Dzorwulu \u00b7 Same-day",
+   "type": "text",
+   "width": 620,
+   "x": 740,
+   "y": 668
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 17,
+    "lineHeight": "140%"
+   },
+   "text": "Kumasi \u2014 Asokwa depot \u00b7 Next day",
+   "type": "text",
+   "width": 620,
+   "x": 740,
+   "y": 728
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 17,
+    "lineHeight": "140%"
+   },
+   "text": "Takoradi \u2014 Harbour Road depot \u00b7 1\u20132 days",
+   "type": "text",
+   "width": 620,
+   "x": 740,
+   "y": 788
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 17,
+    "lineHeight": "140%"
+   },
+   "text": "Tema Port \u2014 Berth-side office, FCL / LCL \u00b7 Port same-day",
+   "type": "text",
+   "width": 620,
+   "x": 740,
+   "y": 848
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Fleet & Coverage"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 17,
+    "lineHeight": "140%"
+   },
+   "text": "Tamale \u2014 Northern depot \u00b7 2 days",
+   "type": "text",
+   "width": 620,
+   "x": 740,
+   "y": 908
+  }
+ }
+]

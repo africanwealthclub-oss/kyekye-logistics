@@ -1,0 +1,1969 @@
+[
+ {
+  "as": "Tracking",
+  "command": "frame.create",
+  "params": {
+   "height": 960,
+   "name": "Tracking",
+   "props": {
+    "fill": "#F2F5F8"
+   },
+   "width": 1440,
+   "x": 4800,
+   "y": 0
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold",
+    "letterSpacing": 2
+   },
+   "text": "TRACKING PORTAL",
+   "type": "text",
+   "width": 600,
+   "x": 80,
+   "y": 56
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 56,
+    "fontStyle": "Bold"
+   },
+   "text": "Where is my parcel, right now?",
+   "type": "text",
+   "width": 1000,
+   "x": 80,
+   "y": 84
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 700,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16
+   },
+   "type": "rectangle",
+   "width": 1280,
+   "x": 80,
+   "y": 170
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#B45309",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold",
+    "letterSpacing": 2
+   },
+   "text": "TRACKING NUMBER",
+   "type": "text",
+   "width": 400,
+   "x": 112,
+   "y": 198
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 32,
+    "fontStyle": "Bold"
+   },
+   "text": "KYK-GH-784512",
+   "type": "text",
+   "width": 500,
+   "x": 112,
+   "y": 222
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 16
+   },
+   "text": "Osu, Accra \u2192 Adum, Kumasi \u00b7 Road Freight \u00b7 12 kg",
+   "type": "text",
+   "width": 700,
+   "x": 112,
+   "y": 266
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 40,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#E6F4EA",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 208,
+   "x": 1120,
+   "y": 206
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Out for delivery",
+   "type": "text",
+   "width": 208,
+   "x": 1120,
+   "y": 216
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 10,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#F2F5F8",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 1216,
+   "x": 112,
+   "y": 320
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 10,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 912,
+   "x": 112,
+   "y": 320
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "fontStyle": "Bold"
+   },
+   "text": "Estimated delivery: Mon 8 Dec, before 6:00 pm",
+   "type": "text",
+   "width": 600,
+   "x": 112,
+   "y": 342
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 36,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 36,
+   "x": 112,
+   "y": 400
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 18,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "\u2713",
+   "type": "text",
+   "width": 36,
+   "x": 112,
+   "y": 408
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "Picked up",
+   "type": "text",
+   "width": 280,
+   "x": 112,
+   "y": 446
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 36,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 36,
+   "x": 422,
+   "y": 400
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 18,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "\u2713",
+   "type": "text",
+   "width": 36,
+   "x": 422,
+   "y": 408
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "In transit",
+   "type": "text",
+   "width": 280,
+   "x": 422,
+   "y": 446
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 36,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 36,
+   "x": 732,
+   "y": 400
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 18,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "\u2713",
+   "type": "text",
+   "width": 36,
+   "x": 732,
+   "y": 408
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "Out for delivery  \u00b7  NOW",
+   "type": "text",
+   "width": 280,
+   "x": 732,
+   "y": 446
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 36,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#E4E9EF",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 36,
+   "x": 1042,
+   "y": 400
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 18,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "\u00b7",
+   "type": "text",
+   "width": 36,
+   "x": 1042,
+   "y": 408
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "Delivered",
+   "type": "text",
+   "width": 280,
+   "x": 1042,
+   "y": 446
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 12,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 12,
+   "x": 112,
+   "y": 506
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "Picked up",
+   "type": "text",
+   "width": 500,
+   "x": 140,
+   "y": 500
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "Fri 5 Dec, 09:12 \u2014 Osu, Accra",
+   "type": "text",
+   "width": 620,
+   "x": 700,
+   "y": 500
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 12,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 12,
+   "x": 112,
+   "y": 562
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "Departed Accra depot",
+   "type": "text",
+   "width": 500,
+   "x": 140,
+   "y": 556
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "Fri 5 Dec, 18:30 \u2014 Accra Hub, Dzorwulu",
+   "type": "text",
+   "width": 620,
+   "x": 700,
+   "y": 556
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 12,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 12,
+   "x": 112,
+   "y": 618
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "In transit",
+   "type": "text",
+   "width": 500,
+   "x": 140,
+   "y": 612
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "Sat 6 Dec, 14:40 \u2014 Nsawam depot",
+   "type": "text",
+   "width": 620,
+   "x": 700,
+   "y": 612
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 12,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 12,
+   "x": 112,
+   "y": 674
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "Arrived Kumasi depot",
+   "type": "text",
+   "width": 500,
+   "x": 140,
+   "y": 668
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "Mon 7 Dec, 07:50 \u2014 Asokwa, Kumasi",
+   "type": "text",
+   "width": 620,
+   "x": 700,
+   "y": 668
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 12,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#15803D",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 12,
+   "x": 112,
+   "y": 730
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "Out for delivery",
+   "type": "text",
+   "width": 500,
+   "x": 140,
+   "y": 724
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "Mon 7 Dec, 08:05 \u2014 Kumasi courier K-114",
+   "type": "text",
+   "width": 620,
+   "x": 700,
+   "y": 724
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 12,
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#E4E9EF",
+    "cornerRadius": 999
+   },
+   "type": "rectangle",
+   "width": 12,
+   "x": 112,
+   "y": 786
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 16,
+    "fontStyle": "Bold"
+   },
+   "text": "Delivered",
+   "type": "text",
+   "width": 500,
+   "x": 140,
+   "y": 780
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "Expected Mon 8 Dec, before 6 pm \u2014 Adum, Kumasi",
+   "type": "text",
+   "width": 620,
+   "x": 700,
+   "y": 780
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Tracking"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14
+   },
+   "text": "SMS sent to receiver on pickup  \u00b7  SMS sent on arrival in Kumasi",
+   "type": "text",
+   "width": 1200,
+   "x": 112,
+   "y": 852
+  }
+ },
+ {
+  "as": "Admin Dashboard",
+  "command": "frame.create",
+  "params": {
+   "height": 1000,
+   "name": "Admin Dashboard",
+   "props": {
+    "fill": "#F2F5F8"
+   },
+   "width": 1440,
+   "x": 6400,
+   "y": 0
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 64,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF"
+   },
+   "type": "rectangle",
+   "width": 1440,
+   "x": 0,
+   "y": 0
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 22,
+    "fontStyle": "Bold",
+    "letterSpacing": 2
+   },
+   "text": "KYEKYE",
+   "type": "text",
+   "width": 200,
+   "x": 80,
+   "y": 18
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14
+   },
+   "text": "Operations dashboard  \u00b7  SAMPLE DEMO",
+   "type": "text",
+   "width": 460,
+   "x": 900,
+   "y": 22
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 44,
+    "fontStyle": "Bold"
+   },
+   "text": "Good morning, Operations",
+   "type": "text",
+   "width": 900,
+   "x": 80,
+   "y": 92
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 16
+   },
+   "text": "Mon 7 Dec 2026 \u00b7 1,284 shipments moving today across 5 depots.",
+   "type": "text",
+   "width": 900,
+   "x": 80,
+   "y": 148
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 150,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16
+   },
+   "type": "rectangle",
+   "width": 310,
+   "x": 80,
+   "y": 196
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "Shipments today",
+   "type": "text",
+   "width": 262,
+   "x": 104,
+   "y": 218
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 32,
+    "fontStyle": "Bold"
+   },
+   "text": "1,284",
+   "type": "text",
+   "width": 262,
+   "x": 104,
+   "y": 244
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#15803D",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold"
+   },
+   "text": "+8.1% vs yesterday",
+   "type": "text",
+   "width": 262,
+   "x": 104,
+   "y": 292
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 150,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16
+   },
+   "type": "rectangle",
+   "width": 310,
+   "x": 410,
+   "y": 196
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "On-time delivery",
+   "type": "text",
+   "width": 262,
+   "x": 434,
+   "y": 218
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 32,
+    "fontStyle": "Bold"
+   },
+   "text": "98.2%",
+   "type": "text",
+   "width": 262,
+   "x": 434,
+   "y": 244
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#15803D",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold"
+   },
+   "text": "Target 97% \u2014 beating it",
+   "type": "text",
+   "width": 262,
+   "x": 434,
+   "y": 292
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 150,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16
+   },
+   "type": "rectangle",
+   "width": 310,
+   "x": 740,
+   "y": 196
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "In transit now",
+   "type": "text",
+   "width": 262,
+   "x": 764,
+   "y": 218
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 32,
+    "fontStyle": "Bold"
+   },
+   "text": "342",
+   "type": "text",
+   "width": 262,
+   "x": 764,
+   "y": 244
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#15803D",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold"
+   },
+   "text": "18 on the Accra\u2013Kumasi lane",
+   "type": "text",
+   "width": 262,
+   "x": 764,
+   "y": 292
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 150,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16
+   },
+   "type": "rectangle",
+   "width": 310,
+   "x": 1070,
+   "y": 196
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "Revenue this week",
+   "type": "text",
+   "width": 262,
+   "x": 1094,
+   "y": 218
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 32,
+    "fontStyle": "Bold"
+   },
+   "text": "GH\u20b5 486,200",
+   "type": "text",
+   "width": 262,
+   "x": 1094,
+   "y": 244
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#15803D",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold"
+   },
+   "text": "+12.4% vs last week",
+   "type": "text",
+   "width": 262,
+   "x": 1094,
+   "y": 292
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 300,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16
+   },
+   "type": "rectangle",
+   "width": 560,
+   "x": 80,
+   "y": 378
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 18,
+    "fontStyle": "Bold"
+   },
+   "text": "Shipments this week \u2014 Friday is the peak day",
+   "type": "text",
+   "width": 512,
+   "x": 104,
+   "y": 400
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 13
+   },
+   "text": "Parcels handled per day \u00b7 6,704 total \u00b7 sample figures",
+   "type": "text",
+   "width": 512,
+   "x": 104,
+   "y": 428
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 108,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 6
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 116,
+   "y": 512
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Mon",
+   "type": "text",
+   "width": 60,
+   "x": 110,
+   "y": 630
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 12,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "1180",
+   "type": "text",
+   "width": 60,
+   "x": 110,
+   "y": 492
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 114,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 6
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 188,
+   "y": 506
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Tue",
+   "type": "text",
+   "width": 60,
+   "x": 182,
+   "y": 630
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 12,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "1240",
+   "type": "text",
+   "width": 60,
+   "x": 182,
+   "y": 486
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 120,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 6
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 260,
+   "y": 500
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Wed",
+   "type": "text",
+   "width": 60,
+   "x": 254,
+   "y": 630
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 12,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "1310",
+   "type": "text",
+   "width": 60,
+   "x": 254,
+   "y": 480
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 118,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 6
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 332,
+   "y": 502
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Thu",
+   "type": "text",
+   "width": 60,
+   "x": 326,
+   "y": 630
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 12,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "1284",
+   "type": "text",
+   "width": 60,
+   "x": 326,
+   "y": 482
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 130,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#EA580C",
+    "cornerRadius": 6
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 404,
+   "y": 490
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Fri",
+   "type": "text",
+   "width": 60,
+   "x": 398,
+   "y": 630
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 12,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "1420",
+   "type": "text",
+   "width": 60,
+   "x": 398,
+   "y": 470
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 79,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 6
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 476,
+   "y": 541
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Sat",
+   "type": "text",
+   "width": 60,
+   "x": 470,
+   "y": 630
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 12,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "860",
+   "type": "text",
+   "width": 60,
+   "x": 470,
+   "y": 521
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 38,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "cornerRadius": 6
+   },
+   "type": "rectangle",
+   "width": 48,
+   "x": 548,
+   "y": 582
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 13,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Sun",
+   "type": "text",
+   "width": 60,
+   "x": 542,
+   "y": 630
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 12,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "410",
+   "type": "text",
+   "width": 60,
+   "x": 542,
+   "y": 562
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 300,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 16
+   },
+   "type": "rectangle",
+   "width": 688,
+   "x": 672,
+   "y": 378
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 18,
+    "fontStyle": "Bold"
+   },
+   "text": "Shipments",
+   "type": "text",
+   "width": 400,
+   "x": 696,
+   "y": 400
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 36,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "cornerRadius": 10,
+    "stroke": "#E4E9EF",
+    "strokeWeight": 1
+   },
+   "type": "rectangle",
+   "width": 196,
+   "x": 1140,
+   "y": 396
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#101828",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold",
+    "textAlign": "center"
+   },
+   "text": "Export CSV",
+   "type": "text",
+   "width": 196,
+   "x": 1140,
+   "y": 405
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "fontStyle": "Bold"
+   },
+   "text": "KYK-GH-784512",
+   "type": "text",
+   "width": 220,
+   "x": 696,
+   "y": 452
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "Accra \u2192 Kumasi",
+   "type": "text",
+   "width": 220,
+   "x": 920,
+   "y": 452
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#854D0E",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "Out for delivery",
+   "type": "text",
+   "width": 180,
+   "x": 1160,
+   "y": 452
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "fontStyle": "Bold"
+   },
+   "text": "KYK-GH-784509",
+   "type": "text",
+   "width": 220,
+   "x": 696,
+   "y": 516
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "Tema Port \u2192 Takoradi",
+   "type": "text",
+   "width": 220,
+   "x": 920,
+   "y": 516
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#854D0E",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "In transit",
+   "type": "text",
+   "width": 180,
+   "x": 1160,
+   "y": 516
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#0B2545",
+    "fontFamily": "Barlow",
+    "fontSize": 15,
+    "fontStyle": "Bold"
+   },
+   "text": "KYK-GH-784501",
+   "type": "text",
+   "width": 220,
+   "x": 696,
+   "y": 580
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 15
+   },
+   "text": "East Legon \u2192 Tamale",
+   "type": "text",
+   "width": 220,
+   "x": 920,
+   "y": 580
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#15803D",
+    "fontFamily": "Barlow",
+    "fontSize": 14,
+    "fontStyle": "Bold"
+   },
+   "text": "Delivered",
+   "type": "text",
+   "width": 180,
+   "x": 1160,
+   "y": 580
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#5B6B7C",
+    "fontFamily": "Barlow",
+    "fontSize": 14
+   },
+   "text": "Bookings made in the demo quote flow appear here instantly (stored in this browser only).  Demo login shown on the sign-in page: demo@kyekye-logistics.com / demo123",
+   "type": "text",
+   "width": 1280,
+   "x": 80,
+   "y": 706
+  }
+ },
+ {
+  "command": "image.place",
+  "params": {
+   "height": 200,
+   "mode": "fill",
+   "name": "CTA \u2014 photo-led banner",
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "path": "/home/hatch/workspace/kyekye-logistics/photos/3057960.jpg",
+   "width": 1280,
+   "x": 80,
+   "y": 748
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "height": 200,
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#081A33",
+    "opacity": 0.55
+   },
+   "type": "rectangle",
+   "width": 1280,
+   "x": 80,
+   "y": 748
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow Condensed",
+    "fontSize": 40,
+    "fontStyle": "Bold"
+   },
+   "text": "Ready to ship? Get a quote now.",
+   "type": "text",
+   "width": 1000,
+   "x": 140,
+   "y": 800
+  }
+ },
+ {
+  "command": "node.create",
+  "params": {
+   "parent": {
+    "$ref": "Admin Dashboard"
+   },
+   "props": {
+    "fill": "#FFFFFF",
+    "fontFamily": "Barlow",
+    "fontSize": 17
+   },
+   "text": "Instant GH\u20b5 estimate, pickup tomorrow, tracked all the way.",
+   "type": "text",
+   "width": 1000,
+   "x": 140,
+   "y": 856
+  }
+ }
+]

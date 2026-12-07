@@ -1,0 +1,1 @@
+[{"as":"hero","command":"node.find","params":{"name":"Home — Hero"}},{"command":"inspect.code","params":{"id":{"$ref":"hero","field":"ids/0"},"language":"tailwind"}}]
